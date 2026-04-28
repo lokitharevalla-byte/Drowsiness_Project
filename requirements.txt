@@ -1,0 +1,10 @@
+opencv-python
+numpy
+imutils
+scipy
+deepface
+matplotlib
+seaborn
+Pillow
+tensorflow
+keras
